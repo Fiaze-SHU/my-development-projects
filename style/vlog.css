@@ -19,3 +19,14 @@ img{
    
     width: 500px;
 }
+div{
+    background-color: lightblue;
+    padding: 15px;
+    border: 2px solid navy;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+h1{
+    text-align: center;
+    color: darkblue;
+}
